@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@mipmap/fondo"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:text="Calculadora IMC"
+        android:textColor="#094B0B"
+        android:textSize="24sp"
+        android:textStyle="bold|italic" />
+
+    <EditText
+        android:id="@+id/txt_Altura"
+        android:layout_width="318dp"
+        android:layout_height="64dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#094B0B"
+        android:hint="Ingresa tu altura (m)"
+        android:inputType="numberDecimal"
+        android:textColor="#062107"
+        android:textColorHint="#062107" />
+
+    <EditText
+        android:id="@+id/txt_peso"
+        android:layout_width="315dp"
+        android:layout_height="57dp"
+        android:layout_marginBottom="24dp"
+        android:backgroundTint="#094B0B"
+        android:hint="Ingresa tu peso (kg)"
+        android:inputType="numberDecimal"
+        android:textColor="#062107"
+        android:textColorHint="#062107" />
+
+    <Button
+        android:id="@+id/btn_calcular"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#0B420D"
+        android:text="Calcular IMC"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold|italic" />
+</LinearLayout>
